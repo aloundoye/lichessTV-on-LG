@@ -1,0 +1,20 @@
+{
+  "name": "lichess-tv-webos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Watch Lichess TV on an LG webOS television",
+  "scripts": {
+    "start": "node tools/serve.js 8080",
+    "icons": "node tools/make-icons.js",
+    "simulator": "ares-launch -s 26 -sp /Applications app",
+    "package": "node tools/write-config.js && ares-package app -o dist",
+    "install-tv": "ares-install -d tv dist/com.lichesstv.app_1.0.0_all.ipk",
+    "launch": "ares-launch -d tv com.lichesstv.app",
+    "deploy": "npm run package && npm run install-tv && npm run launch",
+    "keepalive": "bash tools/devmode-keepalive.sh && tail -1 ~/Library/Logs/lichesstv-devmode.log",
+    "keepalive:install": "bash tools/install-keepalive.sh",
+    "keepalive:remove": "bash tools/install-keepalive.sh remove",
+    "signin": "node tools/signin.js",
+    "config": "node tools/write-config.js"
+  }
+}

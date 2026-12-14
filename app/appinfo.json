@@ -1,0 +1,15 @@
+{
+  "id": "com.lichesstv.app",
+  "version": "1.0.0",
+  "vendor": "Personal",
+  "type": "web",
+  "main": "index.html",
+  "title": "Lichess TV",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "bgColor": "#161512",
+  "resolution": "1920x1080",
+  "uiRevision": 2,
+  "requiredACG": [],
+  "disableBackHistoryAPI": true
+}

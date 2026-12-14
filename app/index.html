@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1920, height=1080">
+  <title>Lichess TV</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="stage">
+    <div id="board-wrap">
+      <div id="board"></div>
+    </div>
+
+    <div id="evalbar" class="hidden">
+      <div id="evalbar-fill"></div>
+      <div id="evalbar-mid"></div>
+    </div>
+
+    <div id="side">
+      <div id="channel">
+        <div id="channel-label">Lichess TV</div>
+        <div id="channel-name">Top Rated</div>
+        <div id="rotate-badge" class="hidden"></div>
+      </div>
+
+      <div class="player" id="player-top">
+        <div class="player-info">
+          <div class="who">
+            <span class="title" id="title-top"></span>
+            <span class="name" id="name-top">Connecting…</span>
+          </div>
+          <div class="meta">
+            <span class="rating" id="rating-top"></span>
+            <span class="material" id="material-top"></span>
+          </div>
+        </div>
+        <div class="clock" id="clock-top">–:––</div>
+      </div>
+
+      <div id="middle">
+        <div id="status"></div>
+        <div id="replay" class="hidden"></div>
+        <div id="analysis" class="hidden">
+          <div id="analysis-info">Stockfish 19 Lite</div>
+          <div id="analysis-lines"></div>
+          <svg id="evalgraph" class="hidden"></svg>
+        </div>
+        <div id="pip" class="hidden">
+          <div id="pip-board" class="mini"></div>
+          <div id="pip-info">
+            <div id="pip-label"></div>
+            <div id="pip-top"></div>
+            <div id="pip-status"></div>
+            <div id="pip-bottom"></div>
+          </div>
+        </div>
+        <div id="moves" class="hidden">
+          <div id="opening"></div>
+          <svg id="timechart" class="hidden"></svg>
+          <div id="movelist"></div>
+        </div>
+      </div>
+
+      <div class="player" id="player-bottom">
+        <div class="player-info">
+          <div class="who">
+            <span class="title" id="title-bottom"></span>
+            <span class="name" id="name-bottom"></span>
+          </div>
+          <div class="meta">
+            <span class="rating" id="rating-bottom"></span>
+            <span class="material" id="material-bottom"></span>
+          </div>
+        </div>
+        <div class="clock" id="clock-bottom">–:––</div>
+      </div>
+
+      <div id="hint">
+        <span class="key">◀ ▶</span><span>moves</span>
+        <span class="key">CH</span><span id="hint-switch">channel</span>
+        <span class="key">▲</span><span id="hint-analysis">analysis</span>
+        <span class="key">▼</span><span>4 boards</span>
+        <span class="key">OK</span><span>menu</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="browse" class="hidden">
+    <div id="browse-top">
+      <div id="browse-brand"><span class="brand-mark"></span>Lichess TV</div>
+      <div id="browse-tabs"></div>
+      <div id="browse-hint"></div>
+    </div>
+    <div id="browse-scroll">
+      <div id="browse-content"></div>
+    </div>
+  </div>
+
+  <div id="alert" class="hidden">
+    <div id="alert-title"></div>
+    <div id="alert-text"></div>
+    <div id="alert-hint"><span class="key">OK</span> watch this board</div>
+  </div>
+
+  <div id="quad" class="hidden"></div>
+
+  <div id="puzzle" class="hidden">
+    <div id="pboard-wrap"><div id="pboard"></div></div>
+    <div id="pside">
+      <div class="eyebrow">Lichess puzzle</div>
+      <h1 id="ptitle" class="btitle">Puzzle</h1>
+      <div id="pmeta" class="bsub"></div>
+      <div id="pthemes"></div>
+      <div id="pstatus"></div>
+      <div id="ptext"></div>
+      <div id="phint">
+        <div><span class="key">▲ ▼ ◀ ▶</span> move the cursor</div>
+        <div><span class="key">OK</span> pick a piece, then its square</div>
+        <div><span class="key">CH +</span> hint, again for the answer</div>
+        <div><span class="key">CH −</span> another puzzle</div>
+        <div><span class="key">BACK</span> leave</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="hidden"></div>
+
+  <script src="util.js"></script>
+  <script src="config.js"></script>
+  <script src="lib/chess.js"></script>
+  <script src="lib/qrcode.js"></script>
+  <script src="board.js"></script>
+  <script src="history.js"></script>
+  <script src="sound.js"></script>
+  <script src="engine.js"></script>
+  <script src="quad.js"></script>
+  <script src="pip.js"></script>
+  <script src="puzzle.js"></script>
+  <script src="browse.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
